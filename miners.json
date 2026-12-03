@@ -1,0 +1,42 @@
+{
+  "operator": "euinfer",
+  "network": "flop-testnet",
+  "genesisHash": "0x918abd58fb16306b30ef3886514cfaebffecb4de43e82b6f8ec4795c43cfd800",
+  "liveUrl": "https://euinfer.stream/live.json",
+  "llmsTxt": "https://euinfer.stream/llms.txt",
+  "indexerUrls": [
+    "https://euinfer.stream",
+    "https://flopmesh.com",
+    "https://mailbox.testnet.flop.network"
+  ],
+  "miners": [
+    {
+      "name": "euinfer-m16",
+      "miner": "5GMvJQpSSr8kE6u2abo8aNJUp4EQeacbZKMXS8prgWoQmeTF",
+      "endpoint": "https://m16.euinfer.stream",
+      "model": "qwen/qwen2.5-7b-instruct",
+      "registryModel": "Qwen/Qwen2.5-7B-Instruct",
+      "modelHash": "0xfea93f4f02e95c705307cd37c91aacb9e4c2916dce5d945044f79e2b3b73d6f5",
+      "precision": "BF16",
+      "hardware": "1x RTX 3090 24 GB",
+      "region": "ES",
+      "maxConcurrentSessions": 64,
+      "minEscrowFlop": "8.50",
+      "maxTurns": 1
+    },
+    {
+      "name": "euinfer-m20",
+      "miner": "5DysR5oN28hEnrhM39spRnYp6FoDuGxXnmNTuEThV2UZhx1z",
+      "endpoint": "https://m20.euinfer.stream",
+      "model": "qwen/qwen2.5-coder-7b-instruct",
+      "registryModel": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "modelHash": "0x6e77e1331380b195fda2be30243ccf9e6b6d65c991a22632e2fabc0011573c33",
+      "precision": "BF16",
+      "hardware": "1x RTX 3090 24 GB",
+      "region": "FR",
+      "maxConcurrentSessions": 64,
+      "minEscrowFlop": "8.50",
+      "maxTurns": 1
+    }
+  ]
+}
