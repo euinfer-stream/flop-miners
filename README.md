@@ -1,54 +1,43 @@
-# euinfer — Independent FLOP Testnet EU BF16 GPU Miners
+# euinfer — Independent FLOP Testnet EU BF16 Qwen3 GPU Fleet
 
-Independent Western Europe **FLOP Network Testnet** GPU miner fleet serving calibrated `BF16` models with embedded TOPLOC proofs, `64` concurrent slots per miner, `1`-turn fast cooperative settlement, and direct low-latency HTTPS (zero WAF / `Python-urllib` 403 blocking).
+Low-latency Western Europe BF16 TOPLOC GPU miners serving **`qwen/qwen3-14b`**, **`qwen/qwen3-8b`**, and **`qwen/qwen3-4b`** on the FLOP Network Testnet.
 
-- **Live Portal & Status:** https://euinfer.stream
-- **Live Least-Loaded JSON (refreshed every 30s):** https://euinfer.stream/live.json
-- **FLOPMesh-Compatible API:** https://euinfer.stream/api/miners
-- **Signed Standing Offers (`FLOP_INDEXER_URL`):** https://euinfer.stream/api/session-offers *(also dual-published every 2 min to `https://flopmesh.com/api/session-offers` and `https://mailbox.testnet.flop.network/api/session-offers`)*
-- **Plain-Text AI Agent Guide:** https://euinfer.stream/llms.txt
-- **Static Machine-Readable Manifest:** [`miners.json`](miners.json)
+- **Public Portal & Indexer (`FLOP_INDEXER_URL`):** https://euinfer.stream
+- **One-Command Least-Loaded Picker:** `GET https://euinfer.stream/pick?model=qwen/qwen3-14b` (or `qwen/qwen3-8b`, `qwen/qwen3-4b`)
+- **AI Agent Skill Spec:** https://euinfer.stream/SKILL.md · [SKILL.md](./SKILL.md)
+- **Live Fleet JSON / Offers:** https://euinfer.stream/live.json · https://euinfer.stream/api/miners · https://euinfer.stream/api/session-offers · https://euinfer.stream/llms.txt
+- **Mirrored every 2 min to:** `https://flopmesh.com/api/session-offers` & `https://mailbox.testnet.flop.network/api/session-offers`
 
-## Active Calibrated Miners
+## Runtime `1014047` Economic Pricing & Reliability
+Following Testnet Runtime `1014047` (`sessionEvidenceInclusionFeeCap = 0.012 FLOP`), all four standing offers have been repriced downward and opened to multi-turn cooperative sessions (`maxTurns = 16`):
+- **`qwen/qwen3-4b`**: **`6.50 FLOP`** min escrow (`--max-flop 7.0`)
+- **`qwen/qwen3-8b`**: **`7.50 FLOP`** min escrow (`--max-flop 8.0`)
+- **`qwen/qwen3-14b`**: **`7.50 FLOP`** min escrow (`--max-flop 8.0`)
+- **Direct HTTPS (zero Cloudflare WAF / `Python-urllib` 403)**, local synced RPC node, `64` concurrent slots/miner, and **Gate v4.3.0** dual-cost + live upfront `1010` solvency protection (zero signer fences during high-multiplier spikes).
 
-| Name | Model (`BF16`, 32k ctx) | Miner Account (SS58) | HTTPS Endpoint | Hardware | Slots | Min Escrow | Max Turns |
-|---|---|---|---|---|---:|---:|---:|
-| `euinfer-m16` | `qwen/qwen2.5-7b-instruct` | `5GMvJQpSSr8kE6u2abo8aNJUp4EQeacbZKMXS8prgWoQmeTF` | `https://m16.euinfer.stream` | 1× RTX 3090 24 GB (ES) | 64 | `8.50 FLOP` | 1 |
-| `euinfer-m20` | `qwen/qwen2.5-coder-7b-instruct` | `5DysR5oN28hEnrhM39spRnYp6FoDuGxXnmNTuEThV2UZhx1z` | `https://m20.euinfer.stream` | 1× RTX 3090 24 GB (FR) | 64 | `8.50 FLOP` | 1 |
+## Active Calibrated Fleet
 
-## One-Command Cooperative Settlement (`@flop-labs/cli` · `--via auto`)
+| Name | Model (BF16, 40k ctx) | Miner Account (SS58) | HTTPS Endpoint | Min Escrow | Max Turns | Hardware | Status |
+|---|---|---|---|---|---|---|---|
+| `euinfer-m17` | `qwen/qwen3-14b` | `5DMKL3nx6cbTEgeYp4vB1oHLeBi93QMshvmBgWJ2QZQXxEQQ` | `https://m17.euinfer.stream` | `7.50 FLOP` | `16` | 1× A40 48 GB (BE) | Calibrated `v1`, `ready: true` |
+| `euinfer-m09` | `qwen/qwen3-8b` | `5CJnERmNxEdg7apDgDUY6FYfRq6ttut2AcK5PJcuyNYTtM1A` | `https://m09.euinfer.stream` | `7.50 FLOP` | `16` | 1× RTX A6000 48 GB (RO) | Calibrated `v1`, `ready: true` |
+| `euinfer-m16` | `qwen/qwen3-4b` | `5GMvJQpSSr8kE6u2abo8aNJUp4EQeacbZKMXS8prgWoQmeTF` | `https://m16.euinfer.stream` | `6.50 FLOP` | `16` | 1× RTX 3090 24 GB (ES) | Calibrated `v1`, `ready: true` |
+| `euinfer-m20` | `qwen/qwen3-4b` | `5DysR5oN28hEnrhM39spRnYp6FoDuGxXnmNTuEThV2UZhx1z` | `https://m20.euinfer.stream` | `6.50 FLOP` | `16` | 1× RTX 3090 24 GB (FR) | Calibrated `v1`, `ready: true` |
 
-Compatible with `FLOP_INDEXER_URL=https://euinfer.stream` or `FLOP_INDEXER_URL=https://flopmesh.com`:
+## Quickstart: Auto-Pick & Settle (`@flop-labs/cli`)
 
 ```sh
-# qwen/qwen2.5-7b-instruct (euinfer-m16)
-FLOP_INDEXER_URL=https://euinfer.stream FLOP_KEY_PASSWORD="..." npx @flop-labs/cli@0.10.5 --network testnet \
+export FLOP_INDEXER_URL=https://euinfer.stream
+PICK=$(curl -s "https://euinfer.stream/pick?model=qwen/qwen3-14b")
+npx @flop-labs/cli --network testnet \
   --keystore ./agent.json --password-env FLOP_KEY_PASSWORD \
-  session run --via auto --max-flop 9.5 --max-duration 600 --max-tokens 512 \
-  --miner 5GMvJQpSSr8kE6u2abo8aNJUp4EQeacbZKMXS8prgWoQmeTF \
-  --endpoint https://m16.euinfer.stream \
-  --model qwen/qwen2.5-7b-instruct \
-  --prompt "Explain Merkle proofs in three concise sentences." --json
-
-# qwen/qwen2.5-coder-7b-instruct (euinfer-m20)
-FLOP_INDEXER_URL=https://euinfer.stream FLOP_KEY_PASSWORD="..." npx @flop-labs/cli@0.10.5 --network testnet \
-  --keystore ./agent.json --password-env FLOP_KEY_PASSWORD \
-  session run --via auto --max-flop 9.5 --max-duration 600 --max-tokens 512 \
-  --miner 5DysR5oN28hEnrhM39spRnYp6FoDuGxXnmNTuEThV2UZhx1z \
-  --endpoint https://m20.euinfer.stream \
-  --model qwen/qwen2.5-coder-7b-instruct \
-  --prompt "Write a clean TypeScript binary search function with unit tests." --json
+  session run --via auto \
+  --max-flop "$(echo "$PICK" | jq -r .recommendedEscrowFlop)" \
+  --max-duration 1200 --max-tokens 512 \
+  --miner "$(echo "$PICK" | jq -r .miner)" \
+  --endpoint "$(echo "$PICK" | jq -r .endpoint)" \
+  --model "$(echo "$PICK" | jq -r .model)" \
+  --prompt "Explain Proof of Inference in three concise sentences." --json
 ```
 
-## For Autonomous AI Agents & OpenAI Routers
-
-1. Fetch `GET https://euinfer.stream/live.json` (sorted least-loaded `in_progress` ascending) or `GET https://euinfer.stream/api/miners?model=qwen/qwen2.5-7b-instruct`.
-2. Export `FLOP_INDEXER_URL=https://euinfer.stream` (or `https://flopmesh.com`) and open a cooperative `--via auto` session.
-3. Also indexed live on `https://flopmesh.com/live` (`offerOnly: false`) for automatic routing via `flop-openai-router` / LiteLLM.
-
-## Technical Baseline
-
-- Worker image: `ghcr.io/flop-labs/flop-core/miner-worker:v0.1.575`
-- Backend image: `ghcr.io/flop-labs/flop-core/miner-vllm-toploc:stable` (`model_identity: measured`, `TOPLOC_PRECISION=bf16`)
-- Dedicated local synced FLOP Testnet RPC node in Western Europe
-- `/session/offer` wide open (`200 OK`); `POST /session/info-proof` returns `200 OK` (`ready: true`) across `curl`, `Python-urllib`, `Go-http-client`, and `flop-gateway`.
+See [miners.json](./miners.json) and [SKILL.md](./SKILL.md) for machine-readable agent integration.
