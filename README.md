@@ -13,7 +13,7 @@ Following Testnet Runtime `1014047` (`sessionEvidenceInclusionFeeCap = 0.012 FLO
 - **`qwen/qwen3-4b`**: **`6.50 FLOP`** min escrow (`--max-flop 7.0`)
 - **`qwen/qwen3-8b`**: **`7.50 FLOP`** min escrow (`--max-flop 8.0`)
 - **`qwen/qwen3-14b`**: **`7.50 FLOP`** min escrow (`--max-flop 8.0`)
-- **Direct HTTPS (zero Cloudflare WAF / `Python-urllib` 403)**, local synced RPC node, `64` concurrent slots/miner, and **Gate v5.0.1** dual-cost + live upfront `1010` solvency protection + `0.007 FLOP` priority-tipped evidence registration (zero signer fences during high-multiplier spikes).
+- **Direct HTTPS (zero Cloudflare WAF / `Python-urllib` 403)**, local synced RPC node, and `64` concurrent slots/miner with high-availability session handling.
 
 ## Active Calibrated Fleet
 
