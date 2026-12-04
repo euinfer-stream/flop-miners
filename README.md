@@ -9,7 +9,7 @@ Low-latency Western Europe BF16 TOPLOC GPU miners serving **`qwen/qwen3-14b`**, 
 - **Mirrored every 2 min to:** `https://flopmesh.com/api/session-offers` & `https://mailbox.testnet.flop.network/api/session-offers`
 
 ## Runtime `1014047` Economic Pricing & Reliability
-Following Testnet Runtime `1014047` (`sessionEvidenceInclusionFeeCap = 0.012 FLOP`), all seven standing offers have been repriced downward and opened to multi-turn cooperative sessions (`maxTurns = 16`):
+Following Testnet Runtime `1014047` (`sessionEvidenceInclusionFeeCap = 0.012 FLOP`), all eight standing offers have been repriced downward and opened to multi-turn cooperative sessions (`maxTurns = 16`):
 - **`qwen/qwen3-4b`**: **`6.50 FLOP`** min escrow (`--max-flop 7.0`)
 - **`qwen/qwen3-8b`**: **`7.50 FLOP`** min escrow (`--max-flop 8.0`)
 - **`qwen/qwen3-14b`**: **`7.50 FLOP`** min escrow (`--max-flop 8.0`)
@@ -26,6 +26,7 @@ Following Testnet Runtime `1014047` (`sessionEvidenceInclusionFeeCap = 0.012 FLO
 | `euinfer-m22` | `qwen/qwen3-14b` | `5CAzKH7iUgb5yxCVUUJ9gx3aN1iXaUT2AFMVqAhkFaFbBZKq` | `https://m22.euinfer.stream` | `7.50 FLOP` | `16` | 1× A40 48 GB (BE) | Calibrated `v1`, `ready: true` |
 | `euinfer-m05` | `qwen/qwen3-4b` | `5H49HzCv7tdXqYkkf3jpCvan7idt6zKn7NkGkq2oATMj799R` | `https://m05.euinfer.stream` | `6.50 FLOP` | `16` | 1× RTX 3090 24 GB (BG) | Calibrated `v1`, `ready: true` |
 | `euinfer-m11` | `qwen/qwen3-4b` | `5Gmnwc8JLpxfNrgGNBwHShafQvpnmxqmNMap1uvJgvzSx1KJ` | `https://m11.euinfer.stream` | `6.50 FLOP` | `16` | 1× RTX 3090 Ti 24 GB (RO) | Calibrated `v1`, `ready: true` |
+| `euinfer-m02` | `qwen/qwen3-8b` | `5F9MZHQErZjTj9KPoPj1ppMGWhncB6RJFHoXeUjPw8d8dJ9v` | `https://m02.euinfer.stream` | `7.50 FLOP` | `16` | 1× RTX A6000 48 GB (RO) | Calibrated `v1`, `ready: true` |
 
 ## Quickstart: Auto-Pick & Settle (`@flop-labs/cli`)
 
