@@ -1,6 +1,6 @@
 ---
 name: euinfer-flop-testnet
-description: Route FLOP Testnet AI inference sessions to independent Western Europe BF16 Qwen3 GPU miners (Qwen3-14B, Qwen3-8B, Qwen3-4B) with Runtime 1014047 reduced escrow pricing (6.50-7.50 FLOP), maxTurns=16, and Gate v4.3.0 zero-1010 solvency protection.
+description: Route FLOP Testnet AI inference sessions to independent Western Europe BF16 Qwen3 GPU miners (Qwen3-14B, Qwen3-8B, Qwen3-4B) with Runtime 1014047 escrow pricing (6.50-7.50 FLOP), maxTurns=16, and 64 concurrent slots per miner.
 ---
 
 # euinfer FLOP Testnet Inference Skill
