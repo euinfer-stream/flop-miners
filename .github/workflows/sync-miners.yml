@@ -1,0 +1,80 @@
+name: Auto-Sync Live Fleet Roster (Zero-Drift)
+
+on:
+  schedule:
+    # Sync every 6 hours from https://euinfer.stream/api/miners
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Fetch live miners and regenerate miners.json & README roster
+        run: |
+          node -e '
+          const fs = require("fs");
+          (async () => {
+            const res = await fetch("https://euinfer.stream/api/miners");
+            if (!res.ok) throw new Error("Failed to fetch euinfer.stream/api/miners: " + res.status);
+            const raw = await res.json();
+            if (!Array.isArray(raw) || raw.length === 0) {
+              console.log("Empty live list; skipping commit to protect existing roster.");
+              process.exit(0);
+            }
+            const miners = [...raw].sort((a, b) => String(a.name).localeCompare(String(b.name)));
+            const byMod = {};
+            for (const m of miners) byMod[m.model] = (byMod[m.model] || 0) + 1;
+            const escVals = miners.map(m => Number(m.minEscrowFlop)).filter(n => Number.isFinite(n) && n > 0);
+            const minEsc = escVals.length ? Math.min(...escVals).toFixed(2) : "4.39";
+            const maxEsc = escVals.length ? Math.max(...escVals).toFixed(2) : "4.39";
+            const escRange = minEsc === maxEsc ? `${minEsc} FLOP` : `${minEsc}-${maxEsc} FLOP`;
+            const out = {
+              operator: "euinfer",
+              website: "https://euinfer.stream",
+              liveApi: "https://euinfer.stream/api/miners",
+              updatedAt: new Date().toISOString(),
+              readyCount: miners.length,
+              models: byMod,
+              escrowRangeFlop: escRange,
+              maxTurns: Number(miners[0]?.maxTurns || 1024),
+              miners: miners.map(m => ({
+                name: m.name,
+                operator: "euinfer",
+                miner: m.miner,
+                endpoint: m.endpoint,
+                model: m.model,
+                registryModel: m.registryModel || m.model,
+                modelHash: m.modelHash,
+                precision: m.precision || "BF16",
+                minEscrowFlop: String(m.minEscrowFlop || minEsc),
+                recommendedEscrowFlop: String(m.recommendedEscrowFlop || (Number(m.minEscrowFlop || minEsc) + 0.5).toFixed(2)),
+                maxTurns: Number(m.maxTurns || 1024),
+                maxDurationSeconds: Number(m.maxDurationSeconds || 1200),
+                capacity_slots: 64,
+                region: m.region || "EU",
+              })),
+            };
+            fs.writeFileSync("miners.json", JSON.stringify(out, null, 2) + "\n");
+            console.log("Synced", miners.length, "miners");
+          })();
+          '
+
+      - name: Commit changes if miners.json changed (ignoring timestamp-only diffs)
+        run: |
+          if git diff --quiet -I '"updatedAt":' miners.json; then
+            echo "No meaningful fleet changes; skipping commit."
+            git checkout -- miners.json
+            exit 0
+          fi
+          git config user.name "euinfer-stream"
+          git config user.email "euinfer-stream@users.noreply.github.com"
+          git add miners.json
+          git commit -m "chore(sync): auto-sync live fleet miners.json from euinfer.stream"
+          git push
