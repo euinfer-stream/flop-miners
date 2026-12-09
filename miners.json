@@ -2,12 +2,12 @@
   "operator": "euinfer",
   "website": "https://euinfer.stream",
   "liveApi": "https://euinfer.stream/api/miners",
-  "updatedAt": "2026-12-09T01:28:33.097Z",
+  "updatedAt": "2026-12-09T07:55:23.333Z",
   "readyCount": 15,
   "models": {
     "qwen/qwen3-4b": 3,
-    "qwen/qwen3-8b": 6,
-    "qwen/qwen3-14b": 6
+    "qwen/qwen3-8b": 7,
+    "qwen/qwen3-14b": 5
   },
   "escrowRangeFlop": "4.39 FLOP",
   "maxTurns": 1024,
@@ -42,7 +42,7 @@
       "maxTurns": 1024,
       "maxDurationSeconds": 1200,
       "capacity_slots": 64,
-      "region": "Romania, RO"
+      "region": "Belgium, BE"
     },
     {
       "name": "euinfer-m04",
@@ -58,7 +58,7 @@
       "maxTurns": 1024,
       "maxDurationSeconds": 1200,
       "capacity_slots": 64,
-      "region": "United Kingdom, GB"
+      "region": "Sweden, SE"
     },
     {
       "name": "euinfer-m05",
@@ -81,16 +81,16 @@
       "operator": "euinfer",
       "miner": "5GU369GNErrB2TnGKu458F6kaq9n5wXK2d1Gj2MC6jcP8yEJ",
       "endpoint": "https://m08.euinfer.stream",
-      "model": "qwen/qwen3-14b",
-      "registryModel": "Qwen/Qwen3-14B",
-      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "model": "qwen/qwen3-8b",
+      "registryModel": "Qwen/Qwen3-8B",
+      "modelHash": "0x2dc476dabd39fb86d216e04f3c50313a22fa9e5bfa65f8e236557c30ddfaba55",
       "precision": "BF16",
       "minEscrowFlop": "4.39",
       "recommendedEscrowFlop": "4.89",
       "maxTurns": 1024,
       "maxDurationSeconds": 1200,
       "capacity_slots": 64,
-      "region": "Romania, RO"
+      "region": "Belgium, BE"
     },
     {
       "name": "euinfer-m09",
@@ -122,7 +122,7 @@
       "maxTurns": 1024,
       "maxDurationSeconds": 1200,
       "capacity_slots": 64,
-      "region": "Romania, RO"
+      "region": "Belgium, BE"
     },
     {
       "name": "euinfer-m12",
@@ -170,7 +170,7 @@
       "maxTurns": 1024,
       "maxDurationSeconds": 1200,
       "capacity_slots": 64,
-      "region": "Romania, RO"
+      "region": "Germany, DE"
     },
     {
       "name": "euinfer-m18",
@@ -186,7 +186,7 @@
       "maxTurns": 1024,
       "maxDurationSeconds": 1200,
       "capacity_slots": 64,
-      "region": "Romania, RO"
+      "region": "Germany, DE"
     },
     {
       "name": "euinfer-m20",
@@ -234,7 +234,7 @@
       "maxTurns": 1024,
       "maxDurationSeconds": 1200,
       "capacity_slots": 64,
-      "region": "United Kingdom, GB"
+      "region": "Germany, DE"
     },
     {
       "name": "euinfer-m24",
@@ -250,7 +250,7 @@
       "maxTurns": 1024,
       "maxDurationSeconds": 1200,
       "capacity_slots": 64,
-      "region": "Romania, RO"
+      "region": "Germany, DE"
     }
   ]
 }
