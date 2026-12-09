@@ -2,12 +2,12 @@
   "operator": "euinfer",
   "website": "https://euinfer.stream",
   "liveApi": "https://euinfer.stream/api/miners",
-  "updatedAt": "2026-12-08T21:42:17.781Z",
+  "updatedAt": "2026-12-09T01:28:33.097Z",
   "readyCount": 15,
   "models": {
-    "qwen/qwen3-14b": 6,
+    "qwen/qwen3-4b": 3,
     "qwen/qwen3-8b": 6,
-    "qwen/qwen3-4b": 3
+    "qwen/qwen3-14b": 6
   },
   "escrowRangeFlop": "4.39 FLOP",
   "maxTurns": 1024,
