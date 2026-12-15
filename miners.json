@@ -2,14 +2,14 @@
   "operator": "euinfer",
   "website": "https://euinfer.stream",
   "liveApi": "https://euinfer.stream/api/miners",
-  "updatedAt": "2026-12-15T17:42:22.907Z",
+  "updatedAt": "2026-12-15T19:32:35.441Z",
   "readyCount": 15,
   "models": {
     "qwen/qwen3-14b": 11,
     "qwen/qwen3-8b": 3,
     "qwen/qwen3-4b": 1
   },
-  "escrowRangeFlop": "5.00-6.50 FLOP",
+  "escrowRangeFlop": "4.99-6.50 FLOP",
   "maxTurns": 1024,
   "miners": [
     {
@@ -19,14 +19,14 @@
       "endpoint": "https://m01.euinfer.stream",
       "model": "qwen/qwen3-14b",
       "registryModel": "Qwen/Qwen3-14B",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
       "precision": "BF16",
       "minEscrowFlop": "5.00",
       "recommendedEscrowFlop": "5.50",
       "maxTurns": 1024,
       "maxDurationSeconds": 1200,
       "capacity_slots": 64,
-      "region": "Georgia, US",
-      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce"
+      "region": "Georgia, US"
     },
     {
       "name": "euinfer-m02",
@@ -35,14 +35,14 @@
       "endpoint": "https://m02.euinfer.stream",
       "model": "qwen/qwen3-8b",
       "registryModel": "Qwen/Qwen3-8B",
+      "modelHash": "0x2dc476dabd39fb86d216e04f3c50313a22fa9e5bfa65f8e236557c30ddfaba55",
       "precision": "BF16",
-      "minEscrowFlop": "5.50",
-      "recommendedEscrowFlop": "6.00",
+      "minEscrowFlop": "4.99",
+      "recommendedEscrowFlop": "5.49",
       "maxTurns": 1024,
       "maxDurationSeconds": 1200,
       "capacity_slots": 64,
-      "region": "Belgium, BE",
-      "modelHash": "0x2dc476dabd39fb86d216e04f3c50313a22fa9e5bfa65f8e236557c30ddfaba55"
+      "region": "Belgium, BE"
     },
     {
       "name": "euinfer-m04",
@@ -51,14 +51,14 @@
       "endpoint": "https://m04.euinfer.stream",
       "model": "qwen/qwen3-14b",
       "registryModel": "Qwen/Qwen3-14B",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
       "precision": "BF16",
-      "minEscrowFlop": "5.00",
-      "recommendedEscrowFlop": "5.50",
+      "minEscrowFlop": "4.99",
+      "recommendedEscrowFlop": "5.49",
       "maxTurns": 1024,
       "maxDurationSeconds": 1200,
       "capacity_slots": 64,
-      "region": "Sweden, SE",
-      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce"
+      "region": "Sweden, SE"
     },
     {
       "name": "euinfer-m05",
@@ -83,14 +83,14 @@
       "endpoint": "https://m08.euinfer.stream",
       "model": "qwen/qwen3-14b",
       "registryModel": "Qwen/Qwen3-14B",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
       "precision": "BF16",
       "minEscrowFlop": "5.00",
       "recommendedEscrowFlop": "5.50",
       "maxTurns": 1024,
       "maxDurationSeconds": 1200,
       "capacity_slots": 64,
-      "region": "Utah, US",
-      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce"
+      "region": "Utah, US"
     },
     {
       "name": "euinfer-m09",
@@ -163,14 +163,14 @@
       "endpoint": "https://m17.euinfer.stream",
       "model": "qwen/qwen3-14b",
       "registryModel": "Qwen/Qwen3-14B",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
       "precision": "BF16",
-      "minEscrowFlop": "5.50",
-      "recommendedEscrowFlop": "6.00",
+      "minEscrowFlop": "5.00",
+      "recommendedEscrowFlop": "5.50",
       "maxTurns": 1024,
       "maxDurationSeconds": 1200,
       "capacity_slots": 64,
-      "region": "Germany, DE",
-      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce"
+      "region": "Germany, DE"
     },
     {
       "name": "euinfer-m18",
@@ -211,14 +211,14 @@
       "endpoint": "https://m21.euinfer.stream",
       "model": "qwen/qwen3-14b",
       "registryModel": "Qwen/Qwen3-14B",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
       "precision": "BF16",
-      "minEscrowFlop": "5.00",
-      "recommendedEscrowFlop": "5.50",
+      "minEscrowFlop": "4.99",
+      "recommendedEscrowFlop": "5.49",
       "maxTurns": 1024,
       "maxDurationSeconds": 1200,
       "capacity_slots": 64,
-      "region": "Germany, DE",
-      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce"
+      "region": "Germany, DE"
     },
     {
       "name": "euinfer-m22",
