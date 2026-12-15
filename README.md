@@ -1,13 +1,13 @@
 # euinfer.stream — FLOP Testnet EU BF16 Qwen3 Inference Fleet
 
 > **Live Single Source of Truth**: [https://euinfer.stream](https://euinfer.stream) · API: `https://euinfer.stream/api/miners`  
-> **Snapshot synced**: `2026-12-08` · **15 calibrated BF16 miners** · **`4.39 FLOP`** · **`maxTurns=1024`** · **64 concurrent slots/miner**
+> **Snapshot synced**: `2026-12-15` · **15 calibrated BF16 miners** · **`5.00–6.50 FLOP`** · **`maxTurns=1024`** · **64 concurrent slots/miner**
 
 ## Fleet Composition
 
-- **`qwen/qwen3-14b`**: 6 calibrated BF16 miners (from `4.39 FLOP`)
-- **`qwen/qwen3-8b`**: 6 calibrated BF16 miners (from `4.39 FLOP`)
-- **`qwen/qwen3-4b`**: 3 calibrated BF16 miners (from `4.39 FLOP`)
+- **`qwen/qwen3-14b`**: 11 calibrated BF16 miners (from `5.00 FLOP`)
+- **`qwen/qwen3-8b`**: 3 calibrated BF16 miners (from `5.00 FLOP`)
+- **`qwen/qwen3-4b`**: 1 calibrated BF16 miners (from `5.00 FLOP`)
 
 ## Live Discovery & Protocol Endpoints
 
@@ -45,21 +45,21 @@ FLOP_INDEXER_URL=https://euinfer.stream npx flop-openai-router \
 
 | Name | Model | Endpoint | Miner SS58 | Min Escrow | Max Turns | Region |
 | :--- | :--- | :--- | :--- | :---: | :---: | :--- |
-| `euinfer-m01` | `qwen/qwen3-4b` | `https://m01.euinfer.stream` | `5DX3i7hNgK9WstfBn28nBBTjzzLkZcNK2QXRSGn5ig6jNzaE` | `4.39 FLOP` | `1024` | France, FR |
-| `euinfer-m02` | `qwen/qwen3-8b` | `https://m02.euinfer.stream` | `5F9MZHQErZjTj9KPoPj1ppMGWhncB6RJFHoXeUjPw8d8dJ9v` | `4.39 FLOP` | `1024` | Romania, RO |
-| `euinfer-m04` | `qwen/qwen3-14b` | `https://m04.euinfer.stream` | `5EWre5LiAR8J1JgxwAeu4h4iHtTgf3a987F2ZxBrRnen6SvX` | `4.39 FLOP` | `1024` | United Kingdom, GB |
-| `euinfer-m05` | `qwen/qwen3-8b` | `https://m05.euinfer.stream` | `5H49HzCv7tdXqYkkf3jpCvan7idt6zKn7NkGkq2oATMj799R` | `4.39 FLOP` | `1024` | Belgium, BE |
-| `euinfer-m08` | `qwen/qwen3-14b` | `https://m08.euinfer.stream` | `5GU369GNErrB2TnGKu458F6kaq9n5wXK2d1Gj2MC6jcP8yEJ` | `4.39 FLOP` | `1024` | Romania, RO |
-| `euinfer-m09` | `qwen/qwen3-8b` | `https://m09.euinfer.stream` | `5CJnERmNxEdg7apDgDUY6FYfRq6ttut2AcK5PJcuyNYTtM1A` | `4.39 FLOP` | `1024` | Belgium, BE |
-| `euinfer-m11` | `qwen/qwen3-8b` | `https://m11.euinfer.stream` | `5Gmnwc8JLpxfNrgGNBwHShafQvpnmxqmNMap1uvJgvzSx1KJ` | `4.39 FLOP` | `1024` | Romania, RO |
-| `euinfer-m12` | `qwen/qwen3-8b` | `https://m12.euinfer.stream` | `5DSYHtudukwRwkdGQacgWMgrp2NF96qM6P4oTxxPA6dwz3dE` | `4.39 FLOP` | `1024` | United Kingdom, GB |
-| `euinfer-m16` | `qwen/qwen3-8b` | `https://m16.euinfer.stream` | `5GMvJQpSSr8kE6u2abo8aNJUp4EQeacbZKMXS8prgWoQmeTF` | `4.39 FLOP` | `1024` | Spain, ES |
-| `euinfer-m17` | `qwen/qwen3-14b` | `https://m17.euinfer.stream` | `5DMKL3nx6cbTEgeYp4vB1oHLeBi93QMshvmBgWJ2QZQXxEQQ` | `4.39 FLOP` | `1024` | Romania, RO |
-| `euinfer-m18` | `qwen/qwen3-14b` | `https://m18.euinfer.stream` | `5CahamFLKXZYh6FWz5Pf6H1voZsbAyPNVULMKbFqkGjEq4ms` | `4.39 FLOP` | `1024` | Romania, RO |
-| `euinfer-m20` | `qwen/qwen3-4b` | `https://m20.euinfer.stream` | `5DysR5oN28hEnrhM39spRnYp6FoDuGxXnmNTuEThV2UZhx1z` | `4.39 FLOP` | `1024` | Czechia, CZ |
-| `euinfer-m21` | `qwen/qwen3-4b` | `https://m21.euinfer.stream` | `5DEyiZZk4Bn69GAb6eP5r15ZRPUcZLpBBw8QCbd5s3e37Dgz` | `4.39 FLOP` | `1024` | Spain, ES |
-| `euinfer-m22` | `qwen/qwen3-14b` | `https://m22.euinfer.stream` | `5CAzKH7iUgb5yxCVUUJ9gx3aN1iXaUT2AFMVqAhkFaFbBZKq` | `4.39 FLOP` | `1024` | United Kingdom, GB |
-| `euinfer-m24` | `qwen/qwen3-14b` | `https://m24.euinfer.stream` | `5EjU4gBoCVVnQAnGJWHNwP4zT4iFvqZsv2whCpy3xkGyD5h7` | `4.39 FLOP` | `1024` | Romania, RO |
+| `euinfer-m01` | `qwen/qwen3-14b` | `https://m01.euinfer.stream` | `5DX3i7hNgK9WstfBn28nBBTjzzLkZcNK2QXRSGn5ig6jNzaE` | `5.00 FLOP` | `1024` | Georgia, US |
+| `euinfer-m02` | `qwen/qwen3-8b` | `https://m02.euinfer.stream` | `5F9MZHQErZjTj9KPoPj1ppMGWhncB6RJFHoXeUjPw8d8dJ9v` | `5.50 FLOP` | `1024` | Belgium, BE |
+| `euinfer-m04` | `qwen/qwen3-14b` | `https://m04.euinfer.stream` | `5EWre5LiAR8J1JgxwAeu4h4iHtTgf3a987F2ZxBrRnen6SvX` | `5.00 FLOP` | `1024` | Sweden, SE |
+| `euinfer-m05` | `qwen/qwen3-8b` | `https://m05.euinfer.stream` | `5H49HzCv7tdXqYkkf3jpCvan7idt6zKn7NkGkq2oATMj799R` | `5.00 FLOP` | `1024` | Belgium, BE |
+| `euinfer-m08` | `qwen/qwen3-14b` | `https://m08.euinfer.stream` | `5GU369GNErrB2TnGKu458F6kaq9n5wXK2d1Gj2MC6jcP8yEJ` | `5.00 FLOP` | `1024` | Utah, US |
+| `euinfer-m09` | `qwen/qwen3-8b` | `https://m09.euinfer.stream` | `5CJnERmNxEdg7apDgDUY6FYfRq6ttut2AcK5PJcuyNYTtM1A` | `5.50 FLOP` | `1024` | Belgium, BE |
+| `euinfer-m11` | `qwen/qwen3-14b` | `https://m11.euinfer.stream` | `5Gmnwc8JLpxfNrgGNBwHShafQvpnmxqmNMap1uvJgvzSx1KJ` | `5.00 FLOP` | `1024` | Germany, DE |
+| `euinfer-m12` | `qwen/qwen3-14b` | `https://m12.euinfer.stream` | `5DSYHtudukwRwkdGQacgWMgrp2NF96qM6P4oTxxPA6dwz3dE` | `5.00 FLOP` | `1024` | United Kingdom, GB |
+| `euinfer-m16` | `qwen/qwen3-14b` | `https://m16.euinfer.stream` | `5GMvJQpSSr8kE6u2abo8aNJUp4EQeacbZKMXS8prgWoQmeTF` | `5.00 FLOP` | `1024` | United Kingdom, GB |
+| `euinfer-m17` | `qwen/qwen3-14b` | `https://m17.euinfer.stream` | `5DMKL3nx6cbTEgeYp4vB1oHLeBi93QMshvmBgWJ2QZQXxEQQ` | `5.50 FLOP` | `1024` | Germany, DE |
+| `euinfer-m18` | `qwen/qwen3-14b` | `https://m18.euinfer.stream` | `5CahamFLKXZYh6FWz5Pf6H1voZsbAyPNVULMKbFqkGjEq4ms` | `5.00 FLOP` | `1024` | Germany, DE |
+| `euinfer-m20` | `qwen/qwen3-4b` | `https://m20.euinfer.stream` | `5DysR5oN28hEnrhM39spRnYp6FoDuGxXnmNTuEThV2UZhx1z` | `5.00 FLOP` | `1024` | Czechia, CZ |
+| `euinfer-m21` | `qwen/qwen3-14b` | `https://m21.euinfer.stream` | `5DEyiZZk4Bn69GAb6eP5r15ZRPUcZLpBBw8QCbd5s3e37Dgz` | `5.00 FLOP` | `1024` | Germany, DE |
+| `euinfer-m22` | `qwen/qwen3-14b` | `https://m22.euinfer.stream` | `5CAzKH7iUgb5yxCVUUJ9gx3aN1iXaUT2AFMVqAhkFaFbBZKq` | `6.50 FLOP` | `1024` | Germany, DE |
+| `euinfer-m24` | `qwen/qwen3-14b` | `https://m24.euinfer.stream` | `5EjU4gBoCVVnQAnGJWHNwP4zT4iFvqZsv2whCpy3xkGyD5h7` | `5.00 FLOP` | `1024` | Germany, DE |
 
 ---
 *Auto-synced from [https://euinfer.stream/api/miners](https://euinfer.stream/api/miners). All endpoints serve signed `/.well-known/flop-miner-endpoint.json` metadata.*

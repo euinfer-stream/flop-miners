@@ -16,7 +16,7 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Fetch live miners and regenerate miners.json & README roster
+      - name: Fetch live miners and merge into miners.json
         run: |
           node -e '
           const fs = require("fs");
@@ -28,12 +28,45 @@ jobs:
               console.log("Empty live list; skipping commit to protect existing roster.");
               process.exit(0);
             }
-            const miners = [...raw].sort((a, b) => String(a.name).localeCompare(String(b.name)));
+            let prevList = [];
+            try {
+              const prevObj = JSON.parse(fs.readFileSync("miners.json", "utf8"));
+              prevList = Array.isArray(prevObj) ? prevObj : (prevObj.miners || []);
+            } catch {}
+            const mergedByAddr = new Map();
+            for (const p of prevList) {
+              if (p?.miner) mergedByAddr.set(String(p.miner).toLowerCase(), p);
+            }
+            for (const m of raw) {
+              if (!m?.miner) continue;
+              const k = String(m.miner).toLowerCase();
+              const prev = mergedByAddr.get(k) || {};
+              const mt = Number(m.maxTurns);
+              const safeMaxTurns = Number.isFinite(mt) && mt >= 16 ? mt : Number(prev.maxTurns || 1024);
+              const esc = String(m.minEscrowFlop || prev.minEscrowFlop || "5.00");
+              mergedByAddr.set(k, {
+                name: m.name || prev.name,
+                operator: "euinfer",
+                miner: m.miner,
+                endpoint: m.endpoint || prev.endpoint,
+                model: m.model || prev.model,
+                registryModel: m.registryModel || prev.registryModel || m.model,
+                modelHash: m.modelHash || prev.modelHash,
+                precision: m.precision || prev.precision || "BF16",
+                minEscrowFlop: esc,
+                recommendedEscrowFlop: String(m.recommendedEscrowFlop || (Number(esc) + 0.5).toFixed(2)),
+                maxTurns: safeMaxTurns,
+                maxDurationSeconds: Number(m.maxDurationSeconds || prev.maxDurationSeconds || 1200),
+                capacity_slots: 64,
+                region: m.region || prev.region || "EU",
+              });
+            }
+            const miners = [...mergedByAddr.values()].sort((a, b) => String(a.name).localeCompare(String(b.name)));
             const byMod = {};
             for (const m of miners) byMod[m.model] = (byMod[m.model] || 0) + 1;
             const escVals = miners.map(m => Number(m.minEscrowFlop)).filter(n => Number.isFinite(n) && n > 0);
-            const minEsc = escVals.length ? Math.min(...escVals).toFixed(2) : "4.39";
-            const maxEsc = escVals.length ? Math.max(...escVals).toFixed(2) : "4.39";
+            const minEsc = escVals.length ? Math.min(...escVals).toFixed(2) : "5.00";
+            const maxEsc = escVals.length ? Math.max(...escVals).toFixed(2) : "5.00";
             const escRange = minEsc === maxEsc ? `${minEsc} FLOP` : `${minEsc}-${maxEsc} FLOP`;
             const out = {
               operator: "euinfer",
@@ -43,26 +76,11 @@ jobs:
               readyCount: miners.length,
               models: byMod,
               escrowRangeFlop: escRange,
-              maxTurns: Number(miners[0]?.maxTurns || 1024),
-              miners: miners.map(m => ({
-                name: m.name,
-                operator: "euinfer",
-                miner: m.miner,
-                endpoint: m.endpoint,
-                model: m.model,
-                registryModel: m.registryModel || m.model,
-                modelHash: m.modelHash,
-                precision: m.precision || "BF16",
-                minEscrowFlop: String(m.minEscrowFlop || minEsc),
-                recommendedEscrowFlop: String(m.recommendedEscrowFlop || (Number(m.minEscrowFlop || minEsc) + 0.5).toFixed(2)),
-                maxTurns: Number(m.maxTurns || 1024),
-                maxDurationSeconds: Number(m.maxDurationSeconds || 1200),
-                capacity_slots: 64,
-                region: m.region || "EU",
-              })),
+              maxTurns: Math.max(1024, ...miners.map(x => Number(x.maxTurns || 1024))),
+              miners,
             };
             fs.writeFileSync("miners.json", JSON.stringify(out, null, 2) + "\n");
-            console.log("Synced", miners.length, "miners");
+            console.log("Synced", miners.length, "miners (live:", raw.length, ")");
           })();
           '
 
