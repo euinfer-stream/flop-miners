@@ -2,7 +2,7 @@
   "operator": "euinfer",
   "website": "https://euinfer.stream",
   "liveApi": "https://euinfer.stream/api/miners",
-  "updatedAt": "2026-12-20T00:59:44.600Z",
+  "updatedAt": "2026-12-20T06:56:55.609Z",
   "readyCount": 15,
   "models": {
     "qwen/qwen3-14b": 11,
@@ -133,12 +133,12 @@
       "registryModel": "Qwen/Qwen3-14B",
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
       "precision": "BF16",
-      "minEscrowFlop": "1.25",
-      "recommendedEscrowFlop": "1.75",
+      "minEscrowFlop": "0.99",
+      "recommendedEscrowFlop": "1.49",
       "maxTurns": 1024,
       "maxDurationSeconds": 2400,
       "capacity_slots": 64,
-      "region": "United Kingdom, GB"
+      "region": "Germany, DE"
     },
     {
       "name": "euinfer-m16",
