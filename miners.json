@@ -2,7 +2,7 @@
   "operator": "euinfer",
   "website": "https://euinfer.stream",
   "liveApi": "https://euinfer.stream/api/miners",
-  "updatedAt": "2026-12-19T06:55:07.868Z",
+  "updatedAt": "2026-12-20T00:59:44.600Z",
   "readyCount": 15,
   "models": {
     "qwen/qwen3-14b": 11,
@@ -21,12 +21,12 @@
       "registryModel": "Qwen/Qwen3-14B",
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
       "precision": "BF16",
-      "minEscrowFlop": "1.25",
-      "recommendedEscrowFlop": "1.75",
+      "minEscrowFlop": "0.99",
+      "recommendedEscrowFlop": "1.49",
       "maxTurns": 1024,
       "maxDurationSeconds": 2400,
       "capacity_slots": 64,
-      "region": "Georgia, US"
+      "region": "Czechia, CZ"
     },
     {
       "name": "euinfer-m02",
@@ -53,12 +53,12 @@
       "registryModel": "Qwen/Qwen3-14B",
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
       "precision": "BF16",
-      "minEscrowFlop": "1.25",
-      "recommendedEscrowFlop": "1.75",
+      "minEscrowFlop": "0.99",
+      "recommendedEscrowFlop": "1.49",
       "maxTurns": 1024,
       "maxDurationSeconds": 2400,
       "capacity_slots": 64,
-      "region": "Sweden, SE"
+      "region": "Denmark, DK"
     },
     {
       "name": "euinfer-m05",
@@ -149,12 +149,12 @@
       "registryModel": "Qwen/Qwen3-14B",
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
       "precision": "BF16",
-      "minEscrowFlop": "1.25",
-      "recommendedEscrowFlop": "1.75",
+      "minEscrowFlop": "0.99",
+      "recommendedEscrowFlop": "1.49",
       "maxTurns": 1024,
       "maxDurationSeconds": 2400,
       "capacity_slots": 64,
-      "region": "United Kingdom, GB"
+      "region": "Czechia, CZ"
     },
     {
       "name": "euinfer-m17",
