@@ -56,7 +56,7 @@ FLOP_INDEXER_URL=https://euinfer.stream npx flop-openai-router \
 | `euinfer-m16` | `qwen/qwen3-14b` | `https://m16.euinfer.stream` | `5GMvJQpSSr8kE6u2abo8aNJUp4EQeacbZKMXS8prgWoQmeTF` | `0.99 FLOP` | `1024` | `31` | Germany, DE |
 | `euinfer-m17` | `qwen/qwen3-14b` | `https://m17.euinfer.stream` | `5DMKL3nx6cbTEgeYp4vB1oHLeBi93QMshvmBgWJ2QZQXxEQQ` | `0.99 FLOP` | `1024` | `31` | Czechia, CZ |
 | `euinfer-m18` | `qwen/qwen3-14b` | `https://m18.euinfer.stream` | `5CahamFLKXZYh6FWz5Pf6H1voZsbAyPNVULMKbFqkGjEq4ms` | `0.99 FLOP` | `1024` | `31` | Germany, DE |
-| `euinfer-m20` | `qwen/qwen3-4b` | `https://m20.euinfer.stream` | `5DysR5oN28hEnrhM39spRnYp6FoDuGxXnmNTuEThV2UZhx1z` | `0.95 FLOP` | `1024` | `31` | Czechia, CZ |
+| `euinfer-m20` | `qwen/qwen3-4b` | `https://m20.euinfer.stream` | `5DysR5oN28hEnrhM39spRnYp6FoDuGxXnmNTuEThV2UZhx1z` | `0.95 FLOP` | `1024` | `31` | Sweden, SE |
 | `euinfer-m21` | `qwen/qwen3-14b` | `https://m21.euinfer.stream` | `5DEyiZZk4Bn69GAb6eP5r15ZRPUcZLpBBw8QCbd5s3e37Dgz` | `0.99 FLOP` | `1024` | `31` | Germany, DE |
 | `euinfer-m22` | `qwen/qwen3-14b` | `https://m22.euinfer.stream` | `5CAzKH7iUgb5yxCVUUJ9gx3aN1iXaUT2AFMVqAhkFaFbBZKq` | `0.99 FLOP` | `1024` | `31` | Germany, DE |
 | `euinfer-m24` | `qwen/qwen3-14b` | `https://m24.euinfer.stream` | `5EjU4gBoCVVnQAnGJWHNwP4zT4iFvqZsv2whCpy3xkGyD5h7` | `0.99 FLOP` | `1024` | `31` | Germany, DE |

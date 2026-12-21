@@ -2,7 +2,7 @@
   "operator": "euinfer",
   "website": "https://euinfer.stream",
   "liveApi": "https://euinfer.stream/api/miners",
-  "updatedAt": "2026-12-21T17:03:15.173Z",
+  "updatedAt": "2026-12-21T18:55:21.406Z",
   "readyCount": 15,
   "totalCapacitySlots": 465,
   "models": {
@@ -203,7 +203,7 @@
       "maxTurns": 1024,
       "maxDurationSeconds": 1200,
       "capacity_slots": 31,
-      "region": "Czechia, CZ"
+      "region": "Sweden, SE"
     },
     {
       "name": "euinfer-m21",
