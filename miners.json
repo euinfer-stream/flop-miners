@@ -2,8 +2,9 @@
   "operator": "euinfer",
   "website": "https://euinfer.stream",
   "liveApi": "https://euinfer.stream/api/miners",
-  "updatedAt": "2026-12-20T18:53:03.993Z",
+  "updatedAt": "2026-12-21T17:03:15.173Z",
   "readyCount": 15,
+  "totalCapacitySlots": 465,
   "models": {
     "qwen/qwen3-14b": 11,
     "qwen/qwen3-8b": 3,
@@ -25,7 +26,7 @@
       "recommendedEscrowFlop": "1.49",
       "maxTurns": 1024,
       "maxDurationSeconds": 2400,
-      "capacity_slots": 64,
+      "capacity_slots": 31,
       "region": "Czechia, CZ"
     },
     {
@@ -41,7 +42,7 @@
       "recommendedEscrowFlop": "1.95",
       "maxTurns": 1024,
       "maxDurationSeconds": 2400,
-      "capacity_slots": 64,
+      "capacity_slots": 31,
       "region": "Belgium, BE"
     },
     {
@@ -57,7 +58,7 @@
       "recommendedEscrowFlop": "1.49",
       "maxTurns": 1024,
       "maxDurationSeconds": 2400,
-      "capacity_slots": 64,
+      "capacity_slots": 31,
       "region": "Denmark, DK"
     },
     {
@@ -73,7 +74,7 @@
       "recommendedEscrowFlop": "1.95",
       "maxTurns": 1024,
       "maxDurationSeconds": 2400,
-      "capacity_slots": 64,
+      "capacity_slots": 31,
       "region": "Belgium, BE"
     },
     {
@@ -89,7 +90,7 @@
       "recommendedEscrowFlop": "1.49",
       "maxTurns": 1024,
       "maxDurationSeconds": 2400,
-      "capacity_slots": 64,
+      "capacity_slots": 31,
       "region": "Germany, DE"
     },
     {
@@ -105,7 +106,7 @@
       "recommendedEscrowFlop": "1.95",
       "maxTurns": 1024,
       "maxDurationSeconds": 2400,
-      "capacity_slots": 64,
+      "capacity_slots": 31,
       "region": "Belgium, BE"
     },
     {
@@ -121,7 +122,7 @@
       "recommendedEscrowFlop": "1.49",
       "maxTurns": 1024,
       "maxDurationSeconds": 2400,
-      "capacity_slots": 64,
+      "capacity_slots": 31,
       "region": "Germany, DE"
     },
     {
@@ -137,7 +138,7 @@
       "recommendedEscrowFlop": "1.49",
       "maxTurns": 1024,
       "maxDurationSeconds": 2400,
-      "capacity_slots": 64,
+      "capacity_slots": 31,
       "region": "Germany, DE"
     },
     {
@@ -153,7 +154,7 @@
       "recommendedEscrowFlop": "1.49",
       "maxTurns": 1024,
       "maxDurationSeconds": 2400,
-      "capacity_slots": 64,
+      "capacity_slots": 31,
       "region": "Germany, DE"
     },
     {
@@ -169,7 +170,7 @@
       "recommendedEscrowFlop": "1.49",
       "maxTurns": 1024,
       "maxDurationSeconds": 2400,
-      "capacity_slots": 64,
+      "capacity_slots": 31,
       "region": "Czechia, CZ"
     },
     {
@@ -185,7 +186,7 @@
       "recommendedEscrowFlop": "1.49",
       "maxTurns": 1024,
       "maxDurationSeconds": 2400,
-      "capacity_slots": 64,
+      "capacity_slots": 31,
       "region": "Germany, DE"
     },
     {
@@ -201,7 +202,7 @@
       "recommendedEscrowFlop": "1.45",
       "maxTurns": 1024,
       "maxDurationSeconds": 1200,
-      "capacity_slots": 64,
+      "capacity_slots": 31,
       "region": "Czechia, CZ"
     },
     {
@@ -217,7 +218,7 @@
       "recommendedEscrowFlop": "1.49",
       "maxTurns": 1024,
       "maxDurationSeconds": 2400,
-      "capacity_slots": 64,
+      "capacity_slots": 31,
       "region": "Germany, DE"
     },
     {
@@ -233,7 +234,7 @@
       "recommendedEscrowFlop": "1.49",
       "maxTurns": 1024,
       "maxDurationSeconds": 2400,
-      "capacity_slots": 64,
+      "capacity_slots": 31,
       "region": "Germany, DE"
     },
     {
@@ -249,7 +250,7 @@
       "recommendedEscrowFlop": "1.49",
       "maxTurns": 1024,
       "maxDurationSeconds": 2400,
-      "capacity_slots": 64,
+      "capacity_slots": 31,
       "region": "Germany, DE"
     }
   ]
