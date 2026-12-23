@@ -1,11 +1,11 @@
 # euinfer.stream — FLOP Testnet EU BF16 Qwen3 Inference Fleet
 
 > **Live Single Source of Truth**: [https://euinfer.stream](https://euinfer.stream) · API: `https://euinfer.stream/api/miners`  
-> **Snapshot synced**: `2026-12-23` · **16 calibrated BF16 miners** · **`0.95–3.95 FLOP`** · **`maxTurns=1024`** · **483 total concurrent slots**
+> **Snapshot synced**: `2026-12-23` · **15 calibrated BF16 miners** · **`0.95–3.95 FLOP`** · **`maxTurns=1024`** · **451 total concurrent slots**
 
 ## Fleet Composition
 
-- **`qwen/qwen3-14b`**: 10 calibrated BF16 miners (from `1.15 FLOP`)
+- **`qwen/qwen3-14b`**: 9 calibrated BF16 miners (from `1.15 FLOP`)
 - **`qwen/qwen3-8b`**: 3 calibrated BF16 miners (from `1.45 FLOP`)
 - **`qwen/qwen2.5-14b-instruct`**: 2 calibrated BF16 miners (from `3.95 FLOP`)
 - **`qwen/qwen3-4b`**: 1 calibrated BF16 miner (from `0.95 FLOP`)
@@ -42,13 +42,12 @@ FLOP_INDEXER_URL=https://euinfer.stream npx flop-openai-router \
   --port 8787
 ```
 
-## Active Calibrated Miners (16)
+## Active Calibrated Miners (15)
 
 | Name | Model | Endpoint | Miner SS58 | Min Escrow | Max Turns | Slots | Region |
 | :--- | :--- | :--- | :--- | :---: | :---: | :---: | :--- |
 | `euinfer-m01` | `qwen/qwen3-14b` | `https://m01.euinfer.stream` | `5DX3i7hNgK9WstfBn28nBBTjzzLkZcNK2QXRSGn5ig6jNzaE` | `1.15 FLOP` | `1024` | `31` | Czechia, CZ |
 | `euinfer-m02` | `qwen/qwen3-8b` | `https://m02.euinfer.stream` | `5F9MZHQErZjTj9KPoPj1ppMGWhncB6RJFHoXeUjPw8d8dJ9v` | `1.45 FLOP` | `1024` | `31` | Belgium, BE |
-| `euinfer-m03` | `qwen/qwen3-14b` | `https://m03.euinfer.stream` | `5FeE73tMonXsjGza18po61V1HLzfhir8xrgqi3hzCePf8Maj` | `1.15 FLOP` | `1024` | `32` | Washington, US |
 | `euinfer-m04` | `qwen/qwen3-14b` | `https://m04.euinfer.stream` | `5EWre5LiAR8J1JgxwAeu4h4iHtTgf3a987F2ZxBrRnen6SvX` | `1.15 FLOP` | `1024` | `31` | Denmark, DK |
 | `euinfer-m05` | `qwen/qwen3-8b` | `https://m05.euinfer.stream` | `5H49HzCv7tdXqYkkf3jpCvan7idt6zKn7NkGkq2oATMj799R` | `1.45 FLOP` | `1024` | `31` | Belgium, BE |
 | `euinfer-m08` | `qwen/qwen3-14b` | `https://m08.euinfer.stream` | `5GU369GNErrB2TnGKu458F6kaq9n5wXK2d1Gj2MC6jcP8yEJ` | `1.15 FLOP` | `1024` | `31` | Germany, DE |
