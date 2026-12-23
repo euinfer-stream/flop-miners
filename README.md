@@ -1,12 +1,13 @@
 # euinfer.stream — FLOP Testnet EU BF16 Qwen3 Inference Fleet
 
 > **Live Single Source of Truth**: [https://euinfer.stream](https://euinfer.stream) · API: `https://euinfer.stream/api/miners`  
-> **Snapshot synced**: `2026-12-22` · **18 calibrated BF16 miners** · **`0.95–1.45 FLOP`** · **`maxTurns=1024`** · **561 total concurrent slots**
+> **Snapshot synced**: `2026-12-23` · **17 calibrated BF16 miners** · **`0.95–3.95 FLOP`** · **`maxTurns=1024`** · **516 total concurrent slots**
 
 ## Fleet Composition
 
-- **`qwen/qwen3-14b`**: 14 calibrated BF16 miners (from `1.15 FLOP`)
+- **`qwen/qwen3-14b`**: 11 calibrated BF16 miners (from `1.15 FLOP`)
 - **`qwen/qwen3-8b`**: 3 calibrated BF16 miners (from `1.45 FLOP`)
+- **`qwen/qwen2.5-14b-instruct`**: 2 calibrated BF16 miners (from `3.95 FLOP`)
 - **`qwen/qwen3-4b`**: 1 calibrated BF16 miner (from `0.95 FLOP`)
 
 ## Live Discovery & Protocol Endpoints
@@ -41,7 +42,7 @@ FLOP_INDEXER_URL=https://euinfer.stream npx flop-openai-router \
   --port 8787
 ```
 
-## Active Calibrated Miners (18)
+## Active Calibrated Miners (17)
 
 | Name | Model | Endpoint | Miner SS58 | Min Escrow | Max Turns | Slots | Region |
 | :--- | :--- | :--- | :--- | :---: | :---: | :---: | :--- |
@@ -55,10 +56,9 @@ FLOP_INDEXER_URL=https://euinfer.stream npx flop-openai-router \
 | `euinfer-m08` | `qwen/qwen3-14b` | `https://m08.euinfer.stream` | `5GU369GNErrB2TnGKu458F6kaq9n5wXK2d1Gj2MC6jcP8yEJ` | `1.15 FLOP` | `1024` | `31` | Germany, DE |
 | `euinfer-m09` | `qwen/qwen3-8b` | `https://m09.euinfer.stream` | `5CJnERmNxEdg7apDgDUY6FYfRq6ttut2AcK5PJcuyNYTtM1A` | `1.45 FLOP` | `1024` | `31` | Belgium, BE |
 | `euinfer-m11` | `qwen/qwen3-14b` | `https://m11.euinfer.stream` | `5Gmnwc8JLpxfNrgGNBwHShafQvpnmxqmNMap1uvJgvzSx1KJ` | `1.15 FLOP` | `1024` | `31` | Germany, DE |
-| `euinfer-m12` | `qwen/qwen3-14b` | `https://m12.euinfer.stream` | `5DSYHtudukwRwkdGQacgWMgrp2NF96qM6P4oTxxPA6dwz3dE` | `1.15 FLOP` | `1024` | `31` | Germany, DE |
+| `euinfer-m12` | `qwen/qwen2.5-14b-instruct` | `https://m12.euinfer.stream` | `5DSYHtudukwRwkdGQacgWMgrp2NF96qM6P4oTxxPA6dwz3dE` | `3.95 FLOP` | `1024` | `24` | Germany, DE |
 | `euinfer-m16` | `qwen/qwen3-14b` | `https://m16.euinfer.stream` | `5GMvJQpSSr8kE6u2abo8aNJUp4EQeacbZKMXS8prgWoQmeTF` | `1.15 FLOP` | `1024` | `31` | Germany, DE |
-| `euinfer-m17` | `qwen/qwen3-14b` | `https://m17.euinfer.stream` | `5DMKL3nx6cbTEgeYp4vB1oHLeBi93QMshvmBgWJ2QZQXxEQQ` | `1.15 FLOP` | `1024` | `31` | Czechia, CZ |
-| `euinfer-m18` | `qwen/qwen3-14b` | `https://m18.euinfer.stream` | `5CahamFLKXZYh6FWz5Pf6H1voZsbAyPNVULMKbFqkGjEq4ms` | `1.15 FLOP` | `1024` | `31` | Germany, DE |
+| `euinfer-m18` | `qwen/qwen2.5-14b-instruct` | `https://m18.euinfer.stream` | `5CahamFLKXZYh6FWz5Pf6H1voZsbAyPNVULMKbFqkGjEq4ms` | `3.95 FLOP` | `1024` | `24` | Germany, DE |
 | `euinfer-m20` | `qwen/qwen3-4b` | `https://m20.euinfer.stream` | `5DysR5oN28hEnrhM39spRnYp6FoDuGxXnmNTuEThV2UZhx1z` | `0.95 FLOP` | `1024` | `31` | Sweden, SE |
 | `euinfer-m21` | `qwen/qwen3-14b` | `https://m21.euinfer.stream` | `5DEyiZZk4Bn69GAb6eP5r15ZRPUcZLpBBw8QCbd5s3e37Dgz` | `1.15 FLOP` | `1024` | `31` | Germany, DE |
 | `euinfer-m22` | `qwen/qwen3-14b` | `https://m22.euinfer.stream` | `5CAzKH7iUgb5yxCVUUJ9gx3aN1iXaUT2AFMVqAhkFaFbBZKq` | `1.15 FLOP` | `1024` | `31` | Germany, DE |
