@@ -2,13 +2,11 @@
   "operator": "euinfer",
   "website": "https://euinfer.stream",
   "liveApi": "https://euinfer.stream/api/miners",
-  "updatedAt": "2026-12-24T18:54:08.396Z",
-  "readyCount": 16,
-  "totalCapacitySlots": 500,
+  "updatedAt": "2026-12-25T01:08:02.601Z",
+  "readyCount": 13,
+  "totalCapacitySlots": 408,
   "models": {
-    "qwen/qwen3-14b": 12,
-    "qwen/qwen3-8b": 3,
-    "qwen/qwen3-4b": 1
+    "qwen/qwen3-14b": 13
   },
   "escrowRangeFlop": "3.91-3.95 FLOP",
   "maxTurns": 1024,
@@ -28,22 +26,6 @@
       "maxDurationSeconds": 2400,
       "capacity_slots": 31,
       "region": "Germany, DE"
-    },
-    {
-      "name": "euinfer-m02",
-      "operator": "euinfer",
-      "miner": "5F9MZHQErZjTj9KPoPj1ppMGWhncB6RJFHoXeUjPw8d8dJ9v",
-      "endpoint": "https://m02.euinfer.stream",
-      "model": "qwen/qwen3-8b",
-      "registryModel": "Qwen/Qwen3-8B",
-      "modelHash": "0x2dc476dabd39fb86d216e04f3c50313a22fa9e5bfa65f8e236557c30ddfaba55",
-      "precision": "BF16",
-      "minEscrowFlop": "3.95",
-      "recommendedEscrowFlop": "4.45",
-      "maxTurns": 1024,
-      "maxDurationSeconds": 2400,
-      "capacity_slots": 31,
-      "region": "Belgium, BE"
     },
     {
       "name": "euinfer-m03",
@@ -78,22 +60,6 @@
       "region": "Denmark, DK"
     },
     {
-      "name": "euinfer-m05",
-      "operator": "euinfer",
-      "miner": "5H49HzCv7tdXqYkkf3jpCvan7idt6zKn7NkGkq2oATMj799R",
-      "endpoint": "https://m05.euinfer.stream",
-      "model": "qwen/qwen3-8b",
-      "registryModel": "Qwen/Qwen3-8B",
-      "modelHash": "0x2dc476dabd39fb86d216e04f3c50313a22fa9e5bfa65f8e236557c30ddfaba55",
-      "precision": "BF16",
-      "minEscrowFlop": "3.95",
-      "recommendedEscrowFlop": "4.45",
-      "maxTurns": 1024,
-      "maxDurationSeconds": 2400,
-      "capacity_slots": 31,
-      "region": "Belgium, BE"
-    },
-    {
       "name": "euinfer-m06",
       "operator": "euinfer",
       "miner": "5HK1uwwnzp4JUubXvaVqHd1qq2b8zHgVWFdjuPF6zG32L2p3",
@@ -106,6 +72,22 @@
       "recommendedEscrowFlop": "4.41",
       "maxTurns": 1024,
       "maxDurationSeconds": 1800,
+      "capacity_slots": 32,
+      "region": "Washington, US"
+    },
+    {
+      "name": "euinfer-m07",
+      "operator": "euinfer",
+      "miner": "5H9i6TCFA7RnGEQELzEWa9ppHcaWbYBZiMJiBjod41HNnYWv",
+      "endpoint": "https://m07.euinfer.stream",
+      "model": "qwen/qwen3-14b",
+      "registryModel": "Qwen/Qwen3-14B",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "precision": "BF16",
+      "minEscrowFlop": "3.91",
+      "recommendedEscrowFlop": "4.41",
+      "maxTurns": 1024,
+      "maxDurationSeconds": 2400,
       "capacity_slots": 32,
       "region": "Washington, US"
     },
@@ -124,22 +106,6 @@
       "maxDurationSeconds": 2400,
       "capacity_slots": 31,
       "region": "Germany, DE"
-    },
-    {
-      "name": "euinfer-m09",
-      "operator": "euinfer",
-      "miner": "5CJnERmNxEdg7apDgDUY6FYfRq6ttut2AcK5PJcuyNYTtM1A",
-      "endpoint": "https://m09.euinfer.stream",
-      "model": "qwen/qwen3-8b",
-      "registryModel": "Qwen/Qwen3-8B",
-      "modelHash": "0x2dc476dabd39fb86d216e04f3c50313a22fa9e5bfa65f8e236557c30ddfaba55",
-      "precision": "BF16",
-      "minEscrowFlop": "3.93",
-      "recommendedEscrowFlop": "4.43",
-      "maxTurns": 1024,
-      "maxDurationSeconds": 2400,
-      "capacity_slots": 31,
-      "region": "Belgium, BE"
     },
     {
       "name": "euinfer-m11",
@@ -190,38 +156,6 @@
       "region": "Germany, DE"
     },
     {
-      "name": "euinfer-m17",
-      "operator": "euinfer",
-      "miner": "5DMKL3nx6cbTEgeYp4vB1oHLeBi93QMshvmBgWJ2QZQXxEQQ",
-      "endpoint": "https://m17.euinfer.stream",
-      "model": "qwen/qwen3-14b",
-      "registryModel": "Qwen/Qwen3-14B",
-      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
-      "precision": "BF16",
-      "minEscrowFlop": "3.92",
-      "recommendedEscrowFlop": "4.42",
-      "maxTurns": 1024,
-      "maxDurationSeconds": 2400,
-      "capacity_slots": 31,
-      "region": "Germany, DE"
-    },
-    {
-      "name": "euinfer-m18",
-      "operator": "euinfer",
-      "miner": "5CahamFLKXZYh6FWz5Pf6H1voZsbAyPNVULMKbFqkGjEq4ms",
-      "endpoint": "https://m18.euinfer.stream",
-      "model": "qwen/qwen3-4b",
-      "registryModel": "Qwen/Qwen3-4B",
-      "modelHash": "0xf2a08aee12ffc0695999ece482a09fc85dd3d6abed479ea7445533f42cc4da21",
-      "precision": "BF16",
-      "minEscrowFlop": "3.92",
-      "recommendedEscrowFlop": "4.42",
-      "maxTurns": 1024,
-      "maxDurationSeconds": 1200,
-      "capacity_slots": 31,
-      "region": "Sweden, SE"
-    },
-    {
       "name": "euinfer-m20",
       "operator": "euinfer",
       "miner": "5DysR5oN28hEnrhM39spRnYp6FoDuGxXnmNTuEThV2UZhx1z",
@@ -252,6 +186,22 @@
       "maxDurationSeconds": 2400,
       "capacity_slots": 31,
       "region": "Germany, DE"
+    },
+    {
+      "name": "euinfer-m22",
+      "operator": "euinfer",
+      "miner": "5CAzKH7iUgb5yxCVUUJ9gx3aN1iXaUT2AFMVqAhkFaFbBZKq",
+      "endpoint": "https://m22.euinfer.stream",
+      "model": "qwen/qwen3-14b",
+      "registryModel": "Qwen/Qwen3-14B",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "precision": "BF16",
+      "minEscrowFlop": "3.95",
+      "recommendedEscrowFlop": "4.45",
+      "maxTurns": 1024,
+      "maxDurationSeconds": 2400,
+      "capacity_slots": 31,
+      "region": "Poland, PL"
     },
     {
       "name": "euinfer-m24",
