@@ -2,11 +2,11 @@
   "operator": "euinfer",
   "website": "https://euinfer.stream",
   "liveApi": "https://euinfer.stream/api/miners",
-  "updatedAt": "2026-12-25T01:08:02.601Z",
-  "readyCount": 13,
-  "totalCapacitySlots": 408,
+  "updatedAt": "2026-12-25T18:52:13.839Z",
+  "readyCount": 12,
+  "totalCapacitySlots": 376,
   "models": {
-    "qwen/qwen3-14b": 13
+    "qwen/qwen3-14b": 12
   },
   "escrowRangeFlop": "3.91-3.95 FLOP",
   "maxTurns": 1024,
@@ -72,22 +72,6 @@
       "recommendedEscrowFlop": "4.41",
       "maxTurns": 1024,
       "maxDurationSeconds": 1800,
-      "capacity_slots": 32,
-      "region": "Washington, US"
-    },
-    {
-      "name": "euinfer-m07",
-      "operator": "euinfer",
-      "miner": "5H9i6TCFA7RnGEQELzEWa9ppHcaWbYBZiMJiBjod41HNnYWv",
-      "endpoint": "https://m07.euinfer.stream",
-      "model": "qwen/qwen3-14b",
-      "registryModel": "Qwen/Qwen3-14B",
-      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
-      "precision": "BF16",
-      "minEscrowFlop": "3.91",
-      "recommendedEscrowFlop": "4.41",
-      "maxTurns": 1024,
-      "maxDurationSeconds": 2400,
       "capacity_slots": 32,
       "region": "Washington, US"
     },
