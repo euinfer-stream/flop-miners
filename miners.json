@@ -2,9 +2,9 @@
   "operator": "euinfer",
   "website": "https://euinfer.stream",
   "liveApi": "https://euinfer.stream/api/miners",
-  "updatedAt": "2026-12-29T13:01:39.902Z",
+  "updatedAt": "2026-12-29T18:58:45.504Z",
   "readyCount": 13,
-  "totalCapacitySlots": 374,
+  "totalCapacitySlots": 362,
   "models": {
     "qwen/qwen3-14b": 13
   },
@@ -120,7 +120,7 @@
       "recommendedEscrowFlop": "6.75",
       "maxTurns": 20,
       "maxDurationSeconds": 3600,
-      "capacity_slots": 26,
+      "capacity_slots": 14,
       "region": "Germany, DE"
     },
     {
