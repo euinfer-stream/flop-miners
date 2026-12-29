@@ -2,9 +2,9 @@
   "operator": "euinfer",
   "website": "https://euinfer.stream",
   "liveApi": "https://euinfer.stream/api/miners",
-  "updatedAt": "2026-12-29T07:25:40.729Z",
+  "updatedAt": "2026-12-29T13:01:39.902Z",
   "readyCount": 13,
-  "totalCapacitySlots": 399,
+  "totalCapacitySlots": 374,
   "models": {
     "qwen/qwen3-14b": 13
   },
@@ -24,7 +24,7 @@
       "recommendedEscrowFlop": "6.75",
       "maxTurns": 20,
       "maxDurationSeconds": 3600,
-      "capacity_slots": 26,
+      "capacity_slots": 10,
       "region": "Germany, DE"
     },
     {
@@ -56,8 +56,8 @@
       "recommendedEscrowFlop": "6.75",
       "maxTurns": 20,
       "maxDurationSeconds": 3600,
-      "capacity_slots": 31,
-      "region": "Denmark, DK"
+      "capacity_slots": 32,
+      "region": "Washington, US"
     },
     {
       "name": "euinfer-m06",
@@ -104,8 +104,8 @@
       "recommendedEscrowFlop": "6.75",
       "maxTurns": 20,
       "maxDurationSeconds": 3600,
-      "capacity_slots": 31,
-      "region": "Belgium, BE"
+      "capacity_slots": 32,
+      "region": "Washington, US"
     },
     {
       "name": "euinfer-m11",
@@ -120,7 +120,7 @@
       "recommendedEscrowFlop": "6.75",
       "maxTurns": 20,
       "maxDurationSeconds": 3600,
-      "capacity_slots": 31,
+      "capacity_slots": 26,
       "region": "Germany, DE"
     },
     {
@@ -168,7 +168,7 @@
       "recommendedEscrowFlop": "6.75",
       "maxTurns": 20,
       "maxDurationSeconds": 3600,
-      "capacity_slots": 28,
+      "capacity_slots": 22,
       "region": "Poland, PL"
     },
     {
