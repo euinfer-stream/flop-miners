@@ -2,11 +2,11 @@
   "operator": "euinfer",
   "website": "https://euinfer.stream",
   "liveApi": "https://euinfer.stream/api/miners",
-  "updatedAt": "2026-12-31T07:15:48.775Z",
-  "readyCount": 12,
-  "totalCapacitySlots": 298,
+  "updatedAt": "2026-12-31T12:58:31.351Z",
+  "readyCount": 9,
+  "totalCapacitySlots": 248,
   "models": {
-    "qwen/qwen3-14b": 12
+    "qwen/qwen3-14b": 9
   },
   "escrowRangeFlop": "6.00 FLOP",
   "maxTurns": 1024,
@@ -60,22 +60,6 @@
       "region": "Washington, US"
     },
     {
-      "name": "euinfer-m07",
-      "operator": "euinfer",
-      "miner": "5H9i6TCFA7RnGEQELzEWa9ppHcaWbYBZiMJiBjod41HNnYWv",
-      "endpoint": "https://m07.euinfer.stream",
-      "model": "qwen/qwen3-14b",
-      "registryModel": "Qwen/Qwen3-14B",
-      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
-      "precision": "BF16",
-      "minEscrowFlop": "6.00",
-      "recommendedEscrowFlop": "6.75",
-      "maxTurns": 360,
-      "maxDurationSeconds": 1800,
-      "capacity_slots": 32,
-      "region": "Washington, US"
-    },
-    {
       "name": "euinfer-m08",
       "operator": "euinfer",
       "miner": "5GU369GNErrB2TnGKu458F6kaq9n5wXK2d1Gj2MC6jcP8yEJ",
@@ -90,22 +74,6 @@
       "maxDurationSeconds": 1800,
       "capacity_slots": 32,
       "region": "Washington, US"
-    },
-    {
-      "name": "euinfer-m11",
-      "operator": "euinfer",
-      "miner": "5Gmnwc8JLpxfNrgGNBwHShafQvpnmxqmNMap1uvJgvzSx1KJ",
-      "endpoint": "https://m11.euinfer.stream",
-      "model": "qwen/qwen3-14b",
-      "registryModel": "Qwen/Qwen3-14B",
-      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
-      "precision": "BF16",
-      "minEscrowFlop": "6.00",
-      "recommendedEscrowFlop": "6.75",
-      "maxTurns": 360,
-      "maxDurationSeconds": 1800,
-      "capacity_slots": 14,
-      "region": "Germany, DE"
     },
     {
       "name": "euinfer-m12",
@@ -124,22 +92,6 @@
       "region": "Poland, PL"
     },
     {
-      "name": "euinfer-m16",
-      "operator": "euinfer",
-      "miner": "5GMvJQpSSr8kE6u2abo8aNJUp4EQeacbZKMXS8prgWoQmeTF",
-      "endpoint": "https://m16.euinfer.stream",
-      "model": "qwen/qwen3-14b",
-      "registryModel": "Qwen/Qwen3-14B",
-      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
-      "precision": "BF16",
-      "minEscrowFlop": "6.00",
-      "recommendedEscrowFlop": "6.75",
-      "maxTurns": 360,
-      "maxDurationSeconds": 1800,
-      "capacity_slots": 14,
-      "region": "Germany, DE"
-    },
-    {
       "name": "euinfer-m20",
       "operator": "euinfer",
       "miner": "5DysR5oN28hEnrhM39spRnYp6FoDuGxXnmNTuEThV2UZhx1z",
@@ -152,7 +104,7 @@
       "recommendedEscrowFlop": "6.75",
       "maxTurns": 360,
       "maxDurationSeconds": 1800,
-      "capacity_slots": 22,
+      "capacity_slots": 32,
       "region": "Poland, PL"
     },
     {
