@@ -2,11 +2,11 @@
   "operator": "euinfer",
   "website": "https://euinfer.stream",
   "liveApi": "https://euinfer.stream/api/miners",
-  "updatedAt": "2026-12-31T01:01:57.994Z",
-  "readyCount": 13,
-  "totalCapacitySlots": 328,
+  "updatedAt": "2026-12-31T07:15:48.775Z",
+  "readyCount": 12,
+  "totalCapacitySlots": 298,
   "models": {
-    "qwen/qwen3-14b": 13
+    "qwen/qwen3-14b": 12
   },
   "escrowRangeFlop": "6.00 FLOP",
   "maxTurns": 1024,
@@ -22,8 +22,8 @@
       "precision": "BF16",
       "minEscrowFlop": "6.00",
       "recommendedEscrowFlop": "6.75",
-      "maxTurns": 128,
-      "maxDurationSeconds": 3600,
+      "maxTurns": 360,
+      "maxDurationSeconds": 1800,
       "capacity_slots": 10,
       "region": "Germany, DE"
     },
@@ -38,8 +38,8 @@
       "precision": "BF16",
       "minEscrowFlop": "6.00",
       "recommendedEscrowFlop": "6.75",
-      "maxTurns": 128,
-      "maxDurationSeconds": 3600,
+      "maxTurns": 360,
+      "maxDurationSeconds": 1800,
       "capacity_slots": 32,
       "region": "Washington, US"
     },
@@ -54,23 +54,7 @@
       "precision": "BF16",
       "minEscrowFlop": "6.00",
       "recommendedEscrowFlop": "6.75",
-      "maxTurns": 128,
-      "maxDurationSeconds": 3600,
-      "capacity_slots": 32,
-      "region": "Washington, US"
-    },
-    {
-      "name": "euinfer-m06",
-      "operator": "euinfer",
-      "miner": "5HK1uwwnzp4JUubXvaVqHd1qq2b8zHgVWFdjuPF6zG32L2p3",
-      "endpoint": "https://m06.euinfer.stream",
-      "model": "qwen/qwen3-14b",
-      "registryModel": "Qwen/Qwen3-14B",
-      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
-      "precision": "BF16",
-      "minEscrowFlop": "6.00",
-      "recommendedEscrowFlop": "6.75",
-      "maxTurns": 128,
+      "maxTurns": 360,
       "maxDurationSeconds": 1800,
       "capacity_slots": 32,
       "region": "Washington, US"
@@ -86,8 +70,8 @@
       "precision": "BF16",
       "minEscrowFlop": "6.00",
       "recommendedEscrowFlop": "6.75",
-      "maxTurns": 128,
-      "maxDurationSeconds": 3600,
+      "maxTurns": 360,
+      "maxDurationSeconds": 1800,
       "capacity_slots": 32,
       "region": "Washington, US"
     },
@@ -102,8 +86,8 @@
       "precision": "BF16",
       "minEscrowFlop": "6.00",
       "recommendedEscrowFlop": "6.75",
-      "maxTurns": 128,
-      "maxDurationSeconds": 3600,
+      "maxTurns": 360,
+      "maxDurationSeconds": 1800,
       "capacity_slots": 32,
       "region": "Washington, US"
     },
@@ -118,8 +102,8 @@
       "precision": "BF16",
       "minEscrowFlop": "6.00",
       "recommendedEscrowFlop": "6.75",
-      "maxTurns": 128,
-      "maxDurationSeconds": 3600,
+      "maxTurns": 360,
+      "maxDurationSeconds": 1800,
       "capacity_slots": 14,
       "region": "Germany, DE"
     },
@@ -134,8 +118,8 @@
       "precision": "BF16",
       "minEscrowFlop": "6.00",
       "recommendedEscrowFlop": "6.75",
-      "maxTurns": 128,
-      "maxDurationSeconds": 3600,
+      "maxTurns": 360,
+      "maxDurationSeconds": 1800,
       "capacity_slots": 32,
       "region": "Poland, PL"
     },
@@ -150,8 +134,8 @@
       "precision": "BF16",
       "minEscrowFlop": "6.00",
       "recommendedEscrowFlop": "6.75",
-      "maxTurns": 128,
-      "maxDurationSeconds": 3600,
+      "maxTurns": 360,
+      "maxDurationSeconds": 1800,
       "capacity_slots": 14,
       "region": "Germany, DE"
     },
@@ -166,8 +150,8 @@
       "precision": "BF16",
       "minEscrowFlop": "6.00",
       "recommendedEscrowFlop": "6.75",
-      "maxTurns": 128,
-      "maxDurationSeconds": 3600,
+      "maxTurns": 360,
+      "maxDurationSeconds": 1800,
       "capacity_slots": 22,
       "region": "Poland, PL"
     },
@@ -182,8 +166,8 @@
       "precision": "BF16",
       "minEscrowFlop": "6.00",
       "recommendedEscrowFlop": "6.75",
-      "maxTurns": 128,
-      "maxDurationSeconds": 3600,
+      "maxTurns": 360,
+      "maxDurationSeconds": 1800,
       "capacity_slots": 14,
       "region": "Germany, DE"
     },
@@ -198,9 +182,9 @@
       "precision": "BF16",
       "minEscrowFlop": "6.00",
       "recommendedEscrowFlop": "6.75",
-      "maxTurns": 128,
-      "maxDurationSeconds": 3600,
-      "capacity_slots": 31,
+      "maxTurns": 360,
+      "maxDurationSeconds": 1800,
+      "capacity_slots": 32,
       "region": "Poland, PL"
     },
     {
@@ -214,9 +198,9 @@
       "precision": "BF16",
       "minEscrowFlop": "6.00",
       "recommendedEscrowFlop": "6.75",
-      "maxTurns": 128,
-      "maxDurationSeconds": 3600,
-      "capacity_slots": 31,
+      "maxTurns": 360,
+      "maxDurationSeconds": 1800,
+      "capacity_slots": 32,
       "region": "Poland, PL"
     }
   ]
