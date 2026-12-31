@@ -1,7 +1,7 @@
 # euinfer.stream — FLOP Testnet EU BF16 Qwen3 Inference Fleet
 
 > **Live Single Source of Truth**: [https://euinfer.stream](https://euinfer.stream) · API: `https://euinfer.stream/api/miners`  
-> **Snapshot synced**: `2026-12-30` · **13 calibrated BF16 miners** · **`6.00 FLOP`** · **`maxTurns=1024`** · **328 total concurrent slots**
+> **Snapshot synced**: `2026-12-31` · **13 calibrated BF16 miners** · **`6.00 FLOP`** · **`maxTurns=1024`** · **328 total concurrent slots**
 
 ## Fleet Composition
 

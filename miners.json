@@ -2,7 +2,7 @@
   "operator": "euinfer",
   "website": "https://euinfer.stream",
   "liveApi": "https://euinfer.stream/api/miners",
-  "updatedAt": "2026-12-30T13:00:03.892Z",
+  "updatedAt": "2026-12-31T01:01:57.994Z",
   "readyCount": 13,
   "totalCapacitySlots": 328,
   "models": {
@@ -71,7 +71,7 @@
       "minEscrowFlop": "6.00",
       "recommendedEscrowFlop": "6.75",
       "maxTurns": 128,
-      "maxDurationSeconds": 3600,
+      "maxDurationSeconds": 1800,
       "capacity_slots": 32,
       "region": "Washington, US"
     },
