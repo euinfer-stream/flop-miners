@@ -2,7 +2,7 @@
   "operator": "euinfer",
   "website": "https://euinfer.stream",
   "liveApi": "https://euinfer.stream/api/miners",
-  "updatedAt": "2027-01-01T12:58:14.443Z",
+  "updatedAt": "2027-01-02T01:01:53.861Z",
   "readyCount": 13,
   "totalCapacitySlots": 340,
   "models": {
@@ -38,7 +38,7 @@
       "precision": "BF16",
       "minEscrowFlop": "6.00",
       "recommendedEscrowFlop": "9.90",
-      "maxTurns": 360,
+      "maxTurns": 55,
       "maxDurationSeconds": 3600,
       "capacity_slots": 32,
       "region": "Washington, US"
@@ -54,7 +54,7 @@
       "precision": "BF16",
       "minEscrowFlop": "6.00",
       "recommendedEscrowFlop": "9.90",
-      "maxTurns": 360,
+      "maxTurns": 55,
       "maxDurationSeconds": 3600,
       "capacity_slots": 32,
       "region": "Washington, US"
@@ -70,7 +70,7 @@
       "precision": "BF16",
       "minEscrowFlop": "6.00",
       "recommendedEscrowFlop": "9.90",
-      "maxTurns": 360,
+      "maxTurns": 55,
       "maxDurationSeconds": 3600,
       "capacity_slots": 32,
       "region": "Washington, US"
@@ -86,7 +86,7 @@
       "precision": "BF16",
       "minEscrowFlop": "6.00",
       "recommendedEscrowFlop": "9.90",
-      "maxTurns": 360,
+      "maxTurns": 55,
       "maxDurationSeconds": 3600,
       "capacity_slots": 32,
       "region": "Washington, US"
@@ -102,7 +102,7 @@
       "precision": "BF16",
       "minEscrowFlop": "6.00",
       "recommendedEscrowFlop": "9.90",
-      "maxTurns": 360,
+      "maxTurns": 55,
       "maxDurationSeconds": 3600,
       "capacity_slots": 32,
       "region": "Washington, US"
