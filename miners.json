@@ -2,7 +2,7 @@
   "operator": "euinfer",
   "website": "https://euinfer.stream",
   "liveApi": "https://euinfer.stream/api/miners",
-  "updatedAt": "2027-01-02T01:01:53.861Z",
+  "updatedAt": "2027-01-02T06:59:23.960Z",
   "readyCount": 13,
   "totalCapacitySlots": 340,
   "models": {
@@ -22,7 +22,7 @@
       "precision": "BF16",
       "minEscrowFlop": "6.00",
       "recommendedEscrowFlop": "9.90",
-      "maxTurns": 360,
+      "maxTurns": 70,
       "maxDurationSeconds": 3600,
       "capacity_slots": 10,
       "region": "Germany, DE"
@@ -118,7 +118,7 @@
       "precision": "BF16",
       "minEscrowFlop": "6.00",
       "recommendedEscrowFlop": "9.90",
-      "maxTurns": 360,
+      "maxTurns": 55,
       "maxDurationSeconds": 3600,
       "capacity_slots": 14,
       "region": "Germany, DE"
@@ -134,7 +134,7 @@
       "precision": "BF16",
       "minEscrowFlop": "6.00",
       "recommendedEscrowFlop": "9.90",
-      "maxTurns": 360,
+      "maxTurns": 39,
       "maxDurationSeconds": 3600,
       "capacity_slots": 32,
       "region": "Poland, PL"
@@ -150,7 +150,7 @@
       "precision": "BF16",
       "minEscrowFlop": "6.00",
       "recommendedEscrowFlop": "9.90",
-      "maxTurns": 360,
+      "maxTurns": 55,
       "maxDurationSeconds": 3600,
       "capacity_slots": 14,
       "region": "Germany, DE"
@@ -166,7 +166,7 @@
       "precision": "BF16",
       "minEscrowFlop": "6.00",
       "recommendedEscrowFlop": "9.90",
-      "maxTurns": 360,
+      "maxTurns": 39,
       "maxDurationSeconds": 3600,
       "capacity_slots": 32,
       "region": "Poland, PL"
@@ -182,7 +182,7 @@
       "precision": "BF16",
       "minEscrowFlop": "6.00",
       "recommendedEscrowFlop": "9.90",
-      "maxTurns": 360,
+      "maxTurns": 55,
       "maxDurationSeconds": 3600,
       "capacity_slots": 14,
       "region": "Germany, DE"
@@ -198,7 +198,7 @@
       "precision": "BF16",
       "minEscrowFlop": "6.00",
       "recommendedEscrowFlop": "9.90",
-      "maxTurns": 360,
+      "maxTurns": 39,
       "maxDurationSeconds": 3600,
       "capacity_slots": 32,
       "region": "Poland, PL"
@@ -214,7 +214,7 @@
       "precision": "BF16",
       "minEscrowFlop": "6.00",
       "recommendedEscrowFlop": "9.90",
-      "maxTurns": 360,
+      "maxTurns": 48,
       "maxDurationSeconds": 3600,
       "capacity_slots": 32,
       "region": "Poland, PL"
